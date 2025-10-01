@@ -1,1 +1,3 @@
-// placeholder for robots.txt
+User-agent: *
+Allow: /
+Sitemap: https://nest-fund.com/sitemap.xml
